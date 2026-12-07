@@ -11,22 +11,6 @@ demonstrations, and technical details, showcasing the individual
 and collaborative development of Chorizo and PiDough throughout
 the semester.
 
-## Chorizo individual demonstrations
-
-[Browse Chorizo videos](Chorizo%20Individual/)
-
-The current recordings include:
-
-- [Assembled hardware demonstration](Chorizo%20Individual/Lab06_Chorizo_Assembled_Hardware_Demonstration.mp4.mp4)
-- [Locomotion and behavior testing](Chorizo%20Individual/Chorizo_Lab07_Locomotion_and_Behavior_Testing.mp4)
-- [Push-up behavior](Chorizo%20Individual/Chorizo_Pushup_Behavior_Demonstration.mp4)
-- [Howling behavior](Chorizo%20Individual/Chorizo_Howling_Behavior_Demonstration.mp4)
-- [Computer vision ball tracking](Chorizo%20Individual/Chorizo_Computer_Vision_Ball_Tracking.mp4)
-- [Extended red-ball tracking test](Chorizo%20Individual/Chorizo_Red_Ball_Tracking_Extended_Test.mp4)
-- [Voice-command demonstration](Chorizo%20Individual/Chorizo_Voice_Command_Demonstration.mp4)
-- [Movement and behavior demonstration (Labs 7–9)](Chorizo%20Individual/Labs07-09_Chorizo_Movement_and_Behavior_Demonstration.mp4)
-- [Classroom presentation](Chorizo%20Individual/Chorizo_Classroom_Presentation_Demonstration.mp4)
-
 ## Cooperative demonstrations
 
 [Browse collaborative videos](Collaborative%20Videos/)
@@ -44,6 +28,6 @@ Failed trials are kept intentionally to document troubleshooting, not just succe
 
 ## Notes
 
-Videos are hosted as files in the repository; download a video if GitHub's in-browser preview does not play it smoothly. 
+Videos are hosted as files in the repository; download a video if GitHub's in-browser preview does not play it smoothly.
 
 For technical implementation details, see [Scripts](../Scripts/README.md).
